@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0682-baseball-game) |
 | [0912-sort-an-array](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0682-baseball-game) |
 ## Number Theory
 |  |
 | ------- |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0682-baseball-game) |
 ## Recursion
 |  |
 | ------- |
