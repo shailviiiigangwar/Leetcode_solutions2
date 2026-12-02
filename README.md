@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0200-number-of-islands) |
 | [0682-baseball-game](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0682-baseball-game) |
 | [0912-sort-an-array](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
@@ -76,4 +77,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0234-palindrome-linked-list) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/shailviiiigangwar/Leetcode_solutions2/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
